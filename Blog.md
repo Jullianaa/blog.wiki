@@ -1,1 +1,1 @@
-## Criação desse blog tem o propósito de discutir assuntos sobre a falta de da auto-estima que a sociedade impóe para as pessoas.
+### Criação desse blog tem o propósito de discutir assuntos sobre a falta de da auto-estima que a sociedade impõe para as pessoas.
